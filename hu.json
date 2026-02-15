@@ -133,16 +133,16 @@
     "Disk": "Lemez",
     "Network (Inbound)": "Hálózat (bejövő)",
     "Network (Outbound)": "Hálózat (kimenő)",
-    "Players Online": "Játékosok online",
+    "Players Online": "Online játékosok",
     "Not Setup": "Nincs beállítva",
 
     "Memory usage is high": "A memóriahasználat magas",
     "CPU usage is high": "A CPU-használat magas",
     "Disk usage is high": "A lemezhasználat magas",
-    "Upgrade": "Frissítés",
+    "Upgrade": "Bővítés",
 
     "home": "Kezdőlap",
-    "container": "Kontejner",
+    "container": "Konténer",
     "Rename": "Átnevezés",
     "Move": "Áthelyezés",
     "Permissions": "Engedélyek",
@@ -163,7 +163,7 @@
 
     "Enable Two-Step Verification": "Kétlépcsős azonosítás engedélyezése",
     "Help protect your account from unauthorized access. You'll be prompted for a verification code each time you sign in.": "Védje fiókját az illetéktelen hozzáféréstől. Minden bejelentkezéskor meg kell adnia egy ellenőrző kódot.",
-    "Scan the QR code above using the two-step authentication app of your choice. Then, enter the 6-digit code generated into the field below.": "Olvassa be a fenti QR-kódot a választott kétlépcsős hitelesítő alkalmazással, majd írja be az alábbi mezőbe a generált 6 számjegyű kódot.",
+    "Scan the QR code above using the two-step authentication app of your choice. Then, enter the 6-digit code generated into the field below.": "Olvassa be a fenti QR-kódot a választott kétlépcsős hitelesítő alkalmazással (pl. Microsoft- vagy Google Authenticator), majd írja be az alábbi mezőbe a generált 6 számjegyű kódot.",
     "Account Password": "Fiók jelszava",
     "Enable": "Engedélyezés",
     "Disable": "Letiltás",
@@ -174,8 +174,8 @@
     "It looks like you have no databases.": "Úgy tűnik, nincs adatbázisa.",
     "Create new database": "Új adatbázis létrehozása",
     "Database Name": "Adatbázis neve",
-    "A descriptive name for your database instance.": "Egy leíró név az adatbázis példányhoz.",
+    "A descriptive name for your database instance.": "Egy leíró név az adatbázishoz.",
     "Connections From": "Kapcsolatok innen",
     "Where connections should be allowed from. Leave blank to allow connections from anywhere.": "Honnan engedélyezett a kapcsolódás. Hagyja üresen, ha bárhonnan engedélyezni szeretné.",
-    "Create Database": "Datenbank erstellen"
+    "Create Database": "Adatbázis létrehozása"
 }
